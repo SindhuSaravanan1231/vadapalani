@@ -1,0 +1,27 @@
+.layout-container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #1e1e2f;
+  color: white;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+app-header {
+  height: 25px;
+  background: #fff;
+}
+
+.dashboard-container {
+  flex-grow: 1;
+  padding: 20px;
+  background: #f8f9fa;
+}

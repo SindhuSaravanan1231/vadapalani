@@ -1,0 +1,47 @@
+.input-group input {
+  color: #fff;
+  border: none;
+}
+.input-group input::placeholder {
+  color: #aaa;
+}
+.btn-outline-light {
+  border: none;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body.light-theme .sidebar {
+  background-color: #ffffff;
+  color: #212529;
+}
+body.light-theme .sidebar .nav-link {
+  color: #212529;
+}
+body.light-theme .sidebar .nav-link.active {
+  background-color: #e9ecef;
+  border-radius: 5px;
+  color: #000;
+}
+
+body.dark-theme .sidebar {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+body.dark-theme .sidebar .nav-link {
+  color: #ffffff;
+}
+body.dark-theme .sidebar .nav-link.active {
+  background-color: #333333;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.sidebar,
+.navbar,
+.card {
+  transition: background-color 0.3s, color 0.3s;
+}
